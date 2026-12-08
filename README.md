@@ -1,4 +1,4 @@
-\# DRACULA — When Code Meets Music
+﻿# DRACULA â€” When Code Meets Music
 
 
 
@@ -6,53 +6,53 @@
 
 
 
-\# 🦇 ESP32 OLED MUSIC VISUALIZER
+# ðŸ¦‡ ESP32 OLED MUSIC VISUALIZER
 
 
 
-\### 128 × 64 Pixels. Endless Creativity.
+### 128 Ã— 64 Pixels. Endless Creativity.
 
 
 
-!\[ESP32](https://img.shields.io/badge/Hardware-ESP32-00979D?style=for-the-badge\&logo=espressif\&logoColor=white)
+![ESP32](https://img.shields.io/badge/Hardware-ESP32-00979D?style=for-the-badge&logo=espressif&logoColor=white)
 
-!\[Arduino](https://img.shields.io/badge/Arduino-IDE-00878F?style=for-the-badge\&logo=arduino\&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 
-!\[CPP](https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+![CPP](https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-!\[OLED](https://img.shields.io/badge/Display-SH1106-0078D4?style=for-the-badge)
+![OLED](https://img.shields.io/badge/Display-SH1106-0078D4?style=for-the-badge)
 
-!\[Version](https://img.shields.io/badge/Version-9.0-8B5CF6?style=for-the-badge)
-
-
-
-!\[Stars](https://img.shields.io/github/stars/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
-
-!\[Forks](https://img.shields.io/github/forks/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
-
-!\[Repo Size](https://img.shields.io/github/repo-size/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
-
-!\[Last Commit](https://img.shields.io/github/last-commit/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
+![Version](https://img.shields.io/badge/Version-9.0-8B5CF6?style=for-the-badge)
 
 
 
-\*\*Music. Mathematics. Microcontrollers.\*\*
+![Stars](https://img.shields.io/github/stars/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
+
+![Forks](https://img.shields.io/github/forks/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
+
+![Repo Size](https://img.shields.io/github/repo-size/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
+
+![Last Commit](https://img.shields.io/github/last-commit/MeSayan-0/esp32-oled-music-visualizer?style=flat-square)
+
+
+
+**Music. Mathematics. Microcontrollers.**
 
 
 
 A cinematic OLED visual experience inspired by  
 
-\*\*Dracula — Tame Impala\*\*
+**Dracula â€” Tame Impala**
 
 
 
-\[Explore the Code](#-quick-start) •
+[Explore the Code](#-quick-start) â€¢
 
-\[Hardware Setup](#-hardware-requirements) •
+[Hardware Setup](#-hardware-requirements) â€¢
 
-\[Instagram](https://www.instagram.com/ganak.io/) •
+[Instagram](https://www.instagram.com/ganak.io/) â€¢
 
-\[Download](https://github.com/MeSayan-0/esp32-oled-music-visualizer/archive/refs/heads/main.zip)
+[Download](https://github.com/MeSayan-0/esp32-oled-music-visualizer/archive/refs/heads/main.zip)
 
 
 
@@ -60,11 +60,11 @@ A cinematic OLED visual experience inspired by
 
 
 
-\---
+---
 
 
 
-\## ⚡ About the Project
+## âš¡ About the Project
 
 
 
@@ -96,11 +96,11 @@ Just code, mathematics and creativity.
 
 
 
-\---
+---
 
 
 
-\## 🎬 Project Highlights
+## ðŸŽ¬ Project Highlights
 
 
 
@@ -112,7 +112,7 @@ Just code, mathematics and creativity.
 
 | Display | SH1106 OLED |
 
-| Resolution | 128 × 64 pixels |
+| Resolution | 128 Ã— 64 pixels |
 
 | Communication | I2C |
 
@@ -132,47 +132,47 @@ Just code, mathematics and creativity.
 
 
 
-\---
+---
 
 
 
-\## ✨ Features
+## âœ¨ Features
 
 
 
-\- Cinematic kinetic typography
+- Cinematic kinetic typography
 
-\- Procedural 3D graphics
+- Procedural 3D graphics
 
-\- Four-dimensional tesseract projection
+- Four-dimensional tesseract projection
 
-\- Real-time particle physics
+- Real-time particle physics
 
-\- Mathematical background animations
+- Mathematical background animations
 
-\- Directional text entrances
+- Directional text entrances
 
-\- Pixel-level text transformations
+- Pixel-level text transformations
 
-\- Dynamic opaque lyric boxes
+- Dynamic opaque lyric boxes
 
-\- Shockwaves and lightning effects
+- Shockwaves and lightning effects
 
-\- Customizable lyric timing
+- Customizable lyric timing
 
-\- Optional external LED effects
+- Optional external LED effects
 
-\- Lightweight embedded implementation
+- Lightweight embedded implementation
 
-\- Offline animation playback
-
-
-
-\---
+- Offline animation playback
 
 
 
-\## 🌀 Visual Animation Engines
+---
+
+
+
+## ðŸŒ€ Visual Animation Engines
 
 
 
@@ -216,11 +216,11 @@ Each visual engine is designed to create dynamic graphics within the constraints
 
 
 
-\---
+---
 
 
 
-\## 🧠 System Architecture
+## ðŸ§  System Architecture
 
 
 
@@ -228,27 +228,27 @@ Each visual engine is designed to create dynamic graphics within the constraints
 
 flowchart TD
 
-&#x20;   A\[ESP32 Microcontroller] --> B\[Animation Timeline]
+&#x20;   A[ESP32 Microcontroller] --> B[Animation Timeline]
 
-&#x20;   B --> C\[Background Visual Engine]
+&#x20;   B --> C[Background Visual Engine]
 
-&#x20;   B --> D\[Kinetic Typography Engine]
+&#x20;   B --> D[Kinetic Typography Engine]
 
-&#x20;   B --> E\[Particle and Impact Engine]
+&#x20;   B --> E[Particle and Impact Engine]
 
-&#x20;   C --> F\[Frame Composition]
+&#x20;   C --> F[Frame Composition]
 
 &#x20;   E --> F
 
-&#x20;   D --> G\[Opaque Lyric Box]
+&#x20;   D --> G[Opaque Lyric Box]
 
 &#x20;   G --> F
 
-&#x20;   F --> H\[I2C Communication]
+&#x20;   F --> H[I2C Communication]
 
-&#x20;   H --> I\[SH1106 OLED Display]
+&#x20;   H --> I[SH1106 OLED Display]
 
-&#x20;   B -. Optional .-> J\[External LED Effects]
+&#x20;   B -. Optional .-> J[External LED Effects]
 
 ```
 
@@ -258,7 +258,7 @@ The firmware combines multiple rendering layers into a single display frame.
 
 
 
-\### Rendering Pipeline
+### Rendering Pipeline
 
 
 
@@ -282,11 +282,11 @@ The opaque lyric box prevents background graphics from interfering with text rea
 
 
 
-\---
+---
 
 
 
-\## 🔧 Hardware Requirements
+## ðŸ”§ Hardware Requirements
 
 
 
@@ -310,11 +310,11 @@ External LEDs and current-limiting resistors are optional.
 
 
 
-\---
+---
 
 
 
-\## 🔌 Wiring Connections
+## ðŸ”Œ Wiring Connections
 
 
 
@@ -336,21 +336,21 @@ External LEDs and current-limiting resistors are optional.
 
 &#x20;      ESP32                 SH1106 OLED
 
-&#x20;   ┌──────────┐            ┌──────────┐
+&#x20;   â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”            â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
 
-&#x20;   │          │            │          │
+&#x20;   â”‚          â”‚            â”‚          â”‚
 
-&#x20;   │     3.3V ├────────────┤ VCC      │
+&#x20;   â”‚     3.3V â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ VCC      â”‚
 
-&#x20;   │      GND ├────────────┤ GND      │
+&#x20;   â”‚      GND â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ GND      â”‚
 
-&#x20;   │   GPIO21 ├────────────┤ SDA      │
+&#x20;   â”‚   GPIO21 â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ SDA      â”‚
 
-&#x20;   │   GPIO22 ├────────────┤ SCL      │
+&#x20;   â”‚   GPIO22 â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ SCL      â”‚
 
-&#x20;   │          │            │          │
+&#x20;   â”‚          â”‚            â”‚          â”‚
 
-&#x20;   └──────────┘            └──────────┘
+&#x20;   â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜            â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 
 ```
 
@@ -364,27 +364,27 @@ Check the pin labels on your particular display module before connecting it.
 
 
 
-\---
+---
 
 
 
-\## 📚 Software Requirements
+## ðŸ“š Software Requirements
 
 
 
-\- Arduino IDE
+- Arduino IDE
 
-\- ESP32 Arduino board package
+- ESP32 Arduino board package
 
-\- Adafruit GFX Library
+- Adafruit GFX Library
 
-\- Adafruit SH110X
+- Adafruit SH110X
 
-\- Adafruit BusIO
+- Adafruit BusIO
 
 
 
-\### Library Installation
+### Library Installation
 
 
 
@@ -392,7 +392,7 @@ Open Arduino IDE and navigate to:
 
 
 
-\*\*Sketch → Include Library → Manage Libraries\*\*
+**Sketch â†’ Include Library â†’ Manage Libraries**
 
 
 
@@ -412,15 +412,15 @@ Adafruit BusIO
 
 
 
-\---
+---
 
 
 
-\## 🚀 Quick Start
+## ðŸš€ Quick Start
 
 
 
-\### Step 1 — Download the Project
+### Step 1 â€” Download the Project
 
 
 
@@ -436,11 +436,11 @@ Alternatively, download the repository using:
 
 
 
-\*\*Code → Download ZIP\*\*
+**Code â†’ Download ZIP**
 
 
 
-\### Step 2 — Open the Firmware
+### Step 2 â€” Open the Firmware
 
 
 
@@ -460,7 +460,7 @@ If Arduino IDE requests a matching sketch folder, allow it to create the `Dracul
 
 
 
-\### Step 3 — Configure Arduino IDE
+### Step 3 â€” Configure Arduino IDE
 
 
 
@@ -474,7 +474,7 @@ Port: Your ESP32 COM port
 
 
 
-\### Step 4 — Connect the Hardware
+### Step 4 â€” Connect the Hardware
 
 
 
@@ -482,7 +482,7 @@ Connect the OLED to the ESP32 according to the wiring table.
 
 
 
-\### Step 5 — Upload
+### Step 5 â€” Upload
 
 
 
@@ -494,7 +494,7 @@ Click Upload in Arduino IDE.
 
 
 
-\### Step 6 — Enjoy
+### Step 6 â€” Enjoy
 
 
 
@@ -502,11 +502,11 @@ Start the animation and synchronize the corresponding music externally.
 
 
 
-\---
+---
 
 
 
-\## ⚙️ Customization
+## âš™ï¸ Customization
 
 
 
@@ -518,53 +518,53 @@ You can experiment with:
 
 
 
-\- Different songs and text sequences
+- Different songs and text sequences
 
-\- Lyric timing and animation duration
+- Lyric timing and animation duration
 
-\- Background visual engines
+- Background visual engines
 
-\- Text entrance effects
+- Text entrance effects
 
-\- Particle behavior
+- Particle behavior
 
-\- Rotation speed
+- Rotation speed
 
-\- Lyric box padding
+- Lyric box padding
 
-\- Display frame rate
+- Display frame rate
 
-\- Optional LED effects
+- Optional LED effects
 
 
 
-\### Example Configuration
+### Example Configuration
 
 
 
 ```cpp
 
-static constexpr bool ENABLE\_LEDS = false;
+static constexpr bool ENABLE_LEDS = false;
 
-static constexpr bool AUTO\_START = true;
+static constexpr bool AUTO_START = true;
 
-static constexpr bool LOOP\_PLAYBACK = false;
+static constexpr bool LOOP_PLAYBACK = false;
 
-static constexpr bool INCLUDE\_REFRAIN = true;
+static constexpr bool INCLUDE_REFRAIN = true;
 
 ```
 
 
 
-\### Lyric Box Configuration
+### Lyric Box Configuration
 
 
 
 ```cpp
 
-static constexpr int LYRIC\_PADDING\_X = 4;
+static constexpr int LYRIC_PADDING_X = 4;
 
-static constexpr int LYRIC\_PADDING\_Y = 3;
+static constexpr int LYRIC_PADDING_Y = 3;
 
 ```
 
@@ -574,11 +574,11 @@ Modify these values according to your preferred visual style.
 
 
 
-\---
+---
 
 
 
-\## 🎵 Music Synchronization
+## ðŸŽµ Music Synchronization
 
 
 
@@ -598,11 +598,11 @@ This version is not a microphone-based or real-time audio frequency visualizer.
 
 
 
-\---
+---
 
 
 
-\## 📁 Repository Structure
+## ðŸ“ Repository Structure
 
 
 
@@ -610,21 +610,21 @@ This version is not a microphone-based or real-time audio frequency visualizer.
 
 esp32-oled-music-visualizer/
 
-│
+â”‚
 
-├── DraculaCinemaV9.ino
+â”œâ”€â”€ DraculaCinemaV9.ino
 
-└── README.md
+â””â”€â”€ README.md
 
 ```
 
 
 
-\---
+---
 
 
 
-\## 🔬 Engineering Concepts
+## ðŸ”¬ Engineering Concepts
 
 
 
@@ -632,101 +632,101 @@ This project demonstrates practical applications of:
 
 
 
-\- Embedded C++ programming
+- Embedded C++ programming
 
-\- I2C communication
+- I2C communication
 
-\- Framebuffer rendering
+- Framebuffer rendering
 
-\- Computer graphics
+- Computer graphics
 
-\- Coordinate transformations
+- Coordinate transformations
 
-\- 3D perspective projection
+- 3D perspective projection
 
-\- Higher-dimensional geometry
+- Higher-dimensional geometry
 
-\- Trigonometric functions
+- Trigonometric functions
 
-\- Particle simulation
+- Particle simulation
 
-\- Time-based animation scheduling
+- Time-based animation scheduling
 
-\- Resource-constrained embedded systems
-
-
-
-\---
+- Resource-constrained embedded systems
 
 
 
-\## 🛠️ Troubleshooting
+---
 
 
 
-\### OLED remains blank
+## ðŸ› ï¸ Troubleshooting
 
 
 
-\- Check VCC and GND connections.
-
-\- Verify SDA and SCL pins.
-
-\- Confirm the I2C address.
-
-\- Ensure the correct SH1106 library is installed.
+### OLED remains blank
 
 
 
-\### Firmware upload fails
+- Check VCC and GND connections.
+
+- Verify SDA and SCL pins.
+
+- Confirm the I2C address.
+
+- Ensure the correct SH1106 library is installed.
 
 
 
-\- Select the correct COM port.
-
-\- Use a USB data cable.
-
-\- Check the ESP32 board selection.
-
-\- Hold the BOOT button during connection if necessary.
+### Firmware upload fails
 
 
 
-\### Animation timing is incorrect
+- Select the correct COM port.
+
+- Use a USB data cable.
+
+- Check the ESP32 board selection.
+
+- Hold the BOOT button during connection if necessary.
 
 
 
-\- Verify the starting point of the external audio.
-
-\- Adjust the lyric timing values.
-
-\- Keep the external music playback speed unchanged.
+### Animation timing is incorrect
 
 
 
-\---
+- Verify the starting point of the external audio.
+
+- Adjust the lyric timing values.
+
+- Keep the external music playback speed unchanged.
 
 
 
-\## 🔮 Future Development
+---
 
 
 
-\- \[ ] Additional music animation sequences
+## ðŸ”® Future Development
 
-\- \[ ] Real-time audio-reactive mode
 
-\- \[ ] Microphone-based beat detection
 
-\- \[ ] Bluetooth animation control
+- [ ] Additional music animation sequences
 
-\- \[ ] Wi-Fi configuration interface
+- [ ] Real-time audio-reactive mode
 
-\- \[ ] Custom animation editor
+- [ ] Microphone-based beat detection
 
-\- \[ ] Larger OLED and TFT display support
+- [ ] Bluetooth animation control
 
-\- \[ ] User-defined visual presets
+- [ ] Wi-Fi configuration interface
+
+- [ ] Custom animation editor
+
+- [ ] Larger OLED and TFT display support
+
+- [ ] User-defined visual presets
 
 
 
@@ -734,11 +734,11 @@ These are proposed future features, not currently implemented functionality.
 
 
 
-\---
+---
 
 
 
-\## 🤝 Contributing
+## ðŸ¤ Contributing
 
 
 
@@ -754,19 +754,19 @@ Any contributions must respect the applicable permissions and licenses of the or
 
 
 
-\---
+---
 
 
 
-\## 📜 Credits \& Copyright
+## ðŸ“œ Credits & Copyright
 
 
 
-\*\*Hardware implementation and project customization\*\*
+**Hardware implementation and project customization**
 
 
 
-Sayan Hazra — Ganak.io
+Sayan Hazra â€” Ganak.io
 
 
 
@@ -780,7 +780,7 @@ Additional firmware development assisted by AI tools.
 
 
 
-\*\*Music inspiration:\*\* Dracula — Tame Impala.
+**Music inspiration:** Dracula â€” Tame Impala.
 
 
 
@@ -796,11 +796,11 @@ Third-party code remains subject to its original licensing and attribution requi
 
 
 
-\---
+---
 
 
 
-\## 👨‍💻 About the Creator
+## ðŸ‘¨â€ðŸ’» About the Creator
 
 
 
@@ -808,23 +808,23 @@ Third-party code remains subject to its original licensing and attribution requi
 
 
 
-\### SAYAN HAZRA
+### SAYAN HAZRA
 
 
 
-Electronics \& Communication Engineering
+Electronics & Communication Engineering
 
 
 
-Embedded Systems • Robotics • IoT • Creative Engineering
+Embedded Systems â€¢ Robotics â€¢ IoT â€¢ Creative Engineering
 
 
 
-\[!\[GitHub](https://img.shields.io/badge/GitHub-MeSayan--0-181717?style=for-the-badge\&logo=github)](https://github.com/MeSayan-0)
+[![GitHub](https://img.shields.io/badge/GitHub-MeSayan--0-181717?style=for-the-badge&logo=github)](https://github.com/MeSayan-0)
 
 
 
-\[!\[Instagram](https://img.shields.io/badge/Instagram-Ganak.io-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/ganak.io/)
+[![Instagram](https://img.shields.io/badge/Instagram-Ganak.io-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ganak.io/)
 
 
 
@@ -832,11 +832,11 @@ Embedded Systems • Robotics • IoT • Creative Engineering
 
 
 
-\---
+---
 
 
 
-\## ⭐ Support This Project
+## â­ Support This Project
 
 
 
@@ -844,15 +844,15 @@ If this project inspired you:
 
 
 
-\- Star this repository.
+- Star this repository.
 
-\- Share it with your engineering friends.
+- Share it with your engineering friends.
 
-\- Build your own version.
+- Build your own version.
 
-\- Suggest the next song.
+- Suggest the next song.
 
-\- Follow Ganak.io for more creative technology projects.
+- Follow Ganak.io for more creative technology projects.
 
 
 
@@ -860,15 +860,15 @@ If this project inspired you:
 
 
 
-\### GANAK.IO
+### GANAK.IO
 
 
 
-\*\*Explore. Learn. Build.\*\*
+**Explore. Learn. Build.**
 
 
 
-\*Turning engineering into experiences.\*
+*Turning engineering into experiences.*
 
 
 
@@ -877,6 +877,7 @@ Made with curiosity, code and creativity.
 
 
 </div>
+
 
 
 
